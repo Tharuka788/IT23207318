@@ -9,10 +9,9 @@ test.describe('Assignment 1 - 24 Pos, 10 Neg, 1 UI', () => {
     await page.goto('https://www.swifttranslator.com/');
   });
 
-  // ==========================================
+  
   // POSITIVE TEST CASES (24 Scenarios)
-  // ==========================================
-
+  
   test('Pos_01: Simple Present', async ({ page }) => {
     const inputBox = page.locator('textarea').first();
     await inputBox.fill('mama dhaen office ekee vaeda karanavaa');
@@ -289,9 +288,9 @@ test.describe('Assignment 1 - 24 Pos, 10 Neg, 1 UI', () => {
     await expect(outputBox).toHaveText('ඔයාට ඒක තේරුණේ නැද්ද?');
   });
 
-  // ==========================================
+
   // UI TEST SCENARIO (1 Scenario)
-  // ==========================================
+
 
   test('UI_01: Verify Real-time Updating', async ({ page }) => {
     const inputBox = page.locator('textarea').first();
